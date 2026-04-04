@@ -33,7 +33,7 @@ export default function Navbar() {
             to="/"
             className="text-2xl font-bold text-white hover:text-brand-gold transition-colors"
           >
-            Om Shakthi
+            OM SHAKTHI PROMOTERS
           </Link>
 
           {/* Desktop Menu */}
