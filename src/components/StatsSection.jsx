@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 export default function StatsSection() {
   const stats = [
     { number: '12+', label: 'Years of Excellence' },
-    { number: '500+', label: 'Projects Delivered' },
+    { number: '10+', label: 'Projects Delivered' },
     { number: '1000+', label: 'Happy Clients' }
   ]
 

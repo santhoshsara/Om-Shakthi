@@ -5,7 +5,6 @@ import StatsSection from '../components/StatsSection'
 import PropertyCard from '../components/PropertyCard'
 import Timeline from '../components/Timeline'
 import TestimonialCard from '../components/TestimonialCard'
-import ContactForm from '../components/ContactForm'
 import { Building2, Hammer, Users, Award } from 'lucide-react'
 import { properties } from '../data/properties'
 
@@ -165,9 +164,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Contact Form */}
-      <ContactForm />
     </div>
   )
 }
