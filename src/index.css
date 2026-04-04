@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-gray-900 overflow-x-hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-brand-dark text-white rounded-full font-semibold hover:shadow-lg transition-all duration-300 hover:scale-105;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 border-2 border-brand-dark text-brand-dark rounded-full font-semibold hover:bg-brand-dark hover:text-white transition-all duration-300;
+  }
+
+  .btn-gold {
+    @apply px-6 py-3 bg-brand-gold text-brand-dark rounded-full font-semibold hover:shadow-lg transition-all duration-300 hover:scale-105;
+  }
+
+  .card-shadow {
+    @apply shadow-lg hover:shadow-2xl transition-shadow duration-300;
+  }
+
+  .gradient-overlay {
+    @apply absolute inset-0 bg-gradient-to-r from-black/60 to-black/30;
+  }
+}

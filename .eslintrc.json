@@ -1,0 +1,31 @@
+{
+  "languages": {
+    "javascript": {
+      "extends": ["eslint:recommended"],
+      "parser": "babel-eslint",
+      "parserOptions": {
+        "ecmaVersion": 2021,
+        "sourceType": "module",
+        "ecmaFeatures": {
+          "jsx": true
+        }
+      },
+      "env": {
+        "browser": true,
+        "es2021": true,
+        "node": true
+      },
+      "settings": {
+        "react": {
+          "version": "detect"
+        }
+      },
+      "rules": {
+        "no-unused-vars": "warn",
+        "no-console": "off",
+        "prefer-const": "warn",
+        "no-var": "error"
+      }
+    }
+  }
+}
