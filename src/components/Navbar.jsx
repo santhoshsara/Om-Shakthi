@@ -1,27 +1,15 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
+import logo from '../assets/Oyes-logo.png'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
-  const [isScrolled, setIsScrolled] = useState(false)
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50)
-    }
-    window.addEventListener('scroll', handleScroll)
-    return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
 
   return (
     <motion.nav
-      className={`fixed w-full z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-brand-dark shadow-lg'
-          : 'bg-transparent'
-      }`}
+      className="fixed top-0 left-0 w-full z-50 bg-brand-dark/95 shadow-lg backdrop-blur-sm transition-all duration-300"
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
@@ -31,9 +19,12 @@ export default function Navbar() {
           {/* Logo */}
           <Link
             to="/"
-            className="text-2xl font-bold text-white hover:text-brand-gold transition-colors"
+            className="flex items-center gap-3"
           >
-            OM SHAKTHI PROMOTERS
+            <img src={logo} alt="OYES logo" className="h-12 w-auto" />
+            <span className="text-xl font-semibold text-white hover:text-brand-gold transition-colors">
+              OM SHAKTHI PROMOTERS
+            </span>
           </Link>
 
           {/* Desktop Menu */}

@@ -221,7 +221,7 @@ export default function Properties() {
               Our concierge service helps you locate off-market exclusive properties that match your specific criteria.
             </p>
             <motion.a
-              href="https://wa.me/919876543210"
+              href="https://wa.me/917695953999"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-brand-gold text-brand-dark px-8 py-4 rounded-full font-semibold hover:shadow-lg transition-all"

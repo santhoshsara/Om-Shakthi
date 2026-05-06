@@ -10,9 +10,9 @@ export default function Timeline() {
   ]
 
   return (
-    <section className="py-16 md:py-24 bg-brand-light">
+    <section className="py-12 md:py-16 bg-brand-light">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="text-center mb-16">
+        <div className="text-center mb-12">
           <motion.h2
             className="text-4xl md:text-5xl font-bold text-brand-dark mb-4"
             initial={{ opacity: 0 }}
@@ -33,7 +33,7 @@ export default function Timeline() {
         </div>
 
         {/* Timeline */}
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-5 md:gap-4">
           {steps.map((step, idx) => (
             <motion.div
               key={idx}
