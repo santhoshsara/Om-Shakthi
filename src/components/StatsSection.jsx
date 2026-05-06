@@ -8,9 +8,9 @@ export default function StatsSection() {
   ]
 
   return (
-    <section className="py-16 md:py-24 bg-brand-dark text-white">
+    <section className="py-12 md:py-16 bg-brand-dark text-white">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {stats.map((stat, idx) => (
             <motion.div
               key={idx}
